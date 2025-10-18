@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NJ Detailing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f4f4f4;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        font-weight: 600;
+        color: #0f0f0f;
+        line-height: 1.3;
+      }
+
+      button {
+        background-color: #5AA7AC;
+        color: black;
+        border: none;
+        padding: 14px 32px;
+        font-size: 15px;
+        font-weight: 500;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      button:hover {
+        background-color: #333;
+        transform: scale(1.05);
+      }
+
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .logo img {
+        transition: all 0.3s ease;
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .logo:hover {
+        transform: scale(1.05);
+      }
+      .navtabs a {
+        transition: all 0.3s ease;
+        margin: 0 15px;
+        font-family: "Poppins", sans-serif;
+        font-size: 15px;
+        text-decoration: none; /* gets rid of hyperlink underline */
+        color: inherit; /* gets rid of hyperlink color */
+        display: inline-block; /* treats anchors as blocks, allowing them to respond to transforms like scale which is used for the hover animation */
+      }
+      .navtabs a:hover {
+        color: #555;
+        transform: scale(1.03);
+      }
+      .book {
+        background-color: #5AA7AC;
+        padding: 15px;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <a href="index.html"><img src="/assets/logo.png" alt="Error displaying image."/></a>
+      </div>
+      <div class="navtabs">
+        <a href="navbar/services.html">Services</a>
+        <a href="navbar/pricing.html">Pricing</a>
+        <a class="book" href="navbar/book.html">Book Now</a>
+        <a href="navbar/gallery.html">Gallery</a>
+        <a href="navbar/about.html">About us</a>
+        <a href="navbar/contact.html">Contact</a>
+      </div>
+    </nav>
+    <div class="container">
+      <div class="content">
+        <h1>Heading<br/>Here</h1>
+        <button>Book Now</button>
+        <!-- include FAQ somewhere at the bottom of index page -->
+      </div>
+    </div>
+  </body>
+</html>
